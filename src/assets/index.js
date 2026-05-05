@@ -29,8 +29,18 @@ import c_plusplus from "./tech/c++.png";
 import c_hash from "./tech/c.png";
 import java from "./tech/java.png";
 import solidity from "./tech/solidity.png";
+import angular from "./tech/angular.png";
+import aws from "./tech/aws.png";
+import kubernetes from "./tech/kubernetis.png";
+import make from "./tech/make.png";
+import n8n from "./tech/n8n.png";
+import pycharm from "./tech/pycharm.png";
+import pytorch from "./tech/pytorch.png";
+import yolo from "./tech/yolo.png";
 
 import gynesysIcon from "./company/geynesys.png";
+import proto from "./company/proto.png";
+import enthsys from "./company/enthsys.png";
 import infiniteEcommerce from "./ecommerce.png";
 import astronumerology from "./astro.png";
 import steth from "./steth01.png";
@@ -42,6 +52,12 @@ import tripguide from "./tripguide.png";
 import rubrixCode from "./company/rubrix_code.png";
 import football from "./football.png";
 import farmHome from "./farm.png";
+import drsami from "./drsami.png";
+import wearism from "./wearism.png";
+import olli from "./olli.png";
+import daad from "./daad.png";
+import cryptify from "./cryptify.png";
+import pair_programing_agent from "./pair_programing_agent.png";
 
 export {
   logo,
@@ -84,5 +100,21 @@ export {
   steth,
   aiClothingDetection,
   rubrixCode,
-  football
+  football,
+  drsami,
+  wearism,
+  olli,
+  daad,
+  cryptify,
+  proto,
+  enthsys,
+  angular,
+  aws,
+  kubernetes,
+  make,
+  n8n,
+  pycharm,
+  pytorch,
+  yolo,
+  pair_programing_agent
 };

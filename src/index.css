@@ -1,4 +1,30 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@font-face {
+  font-family: "Hauora Sans";
+  src: url("./assets/fonts/hauora_sans/fonts/otf/Hauora-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hauora Sans";
+  src: url("./assets/fonts/hauora_sans/fonts/otf/Hauora-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hauora Sans";
+  src: url("./assets/fonts/hauora_sans/fonts/otf/Hauora-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hauora Sans";
+  src: url("./assets/fonts/hauora_sans/fonts/otf/Hauora-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
 
 @tailwind base;
 @tailwind components;
@@ -8,7 +34,8 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
+  font-family: "Hauora Sans", sans-serif;
+  font-weight: 300;
   scroll-behavior: smooth;
   color-scheme: dark;
 }

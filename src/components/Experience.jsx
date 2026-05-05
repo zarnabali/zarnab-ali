@@ -12,8 +12,8 @@ import { textVariant } from '../utils/motion';
 const ExperienceCard = ({ experience }) => {
   return (
     <VerticalTimelineElement
-      contentStyle={{ background: '#1d1836', color: '#fff' }}
-      contentArrowStyle={{ borderRight: '7px solid #232631' }}
+      contentStyle={{ background: 'rgba(29, 24, 54, 0.7)', backdropFilter: 'blur(10px)', color: '#fff', border: '1px solid rgba(255, 255, 255, 0.1)', boxShadow: '0 10px 30px rgba(0, 0, 0, 0.3)', borderRadius: '15px' }}
+      contentArrowStyle={{ borderRight: '7px solid rgba(29, 24, 54, 0.7)' }}
       date={experience.date}
       iconStyle={{ background: experience.iconBg }}
       icon={
@@ -27,9 +27,21 @@ const ExperienceCard = ({ experience }) => {
       }
     >
       <div>
-        <h3 className="text-white text-[24px] font-bold">{experience.title}</h3>
-        <p className="text-secondary text-[16px] font-semibold" style={{ margin: 0 }}>
-          {experience.company_name}
+        <h3 className="text-white text-[24px] font-medium tracking-wide">{experience.title}</h3>
+        <p className="text-secondary text-[16px] font-light" style={{ margin: 0 }}>
+          {experience.company_link ? (
+            <a 
+              href={experience.company_link} 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="hover:text-[#915eff] transition-colors duration-300 flex items-center gap-2"
+            >
+              {experience.company_name}
+              <span className="text-[10px] bg-white/10 px-2 py-0.5 rounded-full">LinkedIn</span>
+            </a>
+          ) : (
+            experience.company_name
+          )}
         </p>
       </div>
 

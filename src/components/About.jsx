@@ -16,10 +16,10 @@ const ServiceCard = ({ index, title, icon }) => {
       >
         <div
           options={{ max: 45, scale: 1, speed: 450 }}
-          className="bg-tertiary rounded-[20px] py-5 px-12 min-h-[250px] flex justify-evenly items-center flex-col"
+          className="bg-tertiary/80 backdrop-blur-sm border border-white/10 rounded-[20px] py-5 px-12 min-h-[250px] flex justify-evenly items-center flex-col shadow-xl hover:shadow-2xl hover:bg-tertiary/90 transition-all duration-300"
         >
-          <img src={icon} alt={title} className="w-16 h-16 object-contain" />
-          <h3 className="text-white text-[20px] font-bold text-center">{title}</h3>
+          <img src={icon} alt={title} className="w-16 h-16 object-contain drop-shadow-md" />
+          <h3 className="text-white text-[20px] font-medium tracking-wide text-center">{title}</h3>
         </div>
       </motion.div>
     </Tilt>
@@ -34,8 +34,8 @@ const About = () => {
         <h2 className={styles.sectionHeadText}>Overview.</h2>
       </motion.div>
 
-      <motion.p variants={fadeIn('', '', 0.1, 0.1)}>
-        I'm a dedicated software engineer with expertise in web and mobile development, along with a strong background in UI/UX design. I specialize in crafting intuitive, scalable, and visually appealing applications that deliver exceptional user experiences. A quick learner and a team player, I’m passionate about turning innovative ideas into functional and impactful solutions. Let’s collaborate to build something extraordinary!
+      <motion.p variants={fadeIn('', '', 0.1, 0.1)} className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px] font-light">
+        Dedicated AI Engineer and Software Developer specializing in intelligent, scalable solutions and immersive digital experiences.
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">

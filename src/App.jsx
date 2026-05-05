@@ -1,6 +1,8 @@
 
 
-import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works, Footer, StarsCanvas } from './components';
+import { 
+  About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works, Resume, Awards, Footer, StarsCanvas, ScrollToTop 
+} from './components';
 import { BrowserRouter } from 'react-router-dom';
 
 
@@ -16,14 +18,17 @@ function App() {
         </div>
         <About/>
         <Experience/>
+        <Awards/>
         <Tech/>
         <Works/>
+        <Resume/>
        
         <div className='relative z-0'>
           <Contact/>
           <StarsCanvas/>
         </div>
         <Footer/>
+        <ScrollToTop />
       </div>
    </BrowserRouter>
   )

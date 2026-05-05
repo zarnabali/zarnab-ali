@@ -18,6 +18,9 @@ module.exports = {
       screens: {
         xs: "450px",
       },
+      fontFamily: {
+        hauora: ["Hauora Sans", "sans-serif"],
+      },
       backgroundImage: {
         "hero-pattern": "url('/src/assets/herobg.png')",
       },

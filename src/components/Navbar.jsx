@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { motion, useScroll } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
 import { styles } from '../styles';
@@ -8,9 +9,14 @@ import { logo, menu, close } from '../assets';
 const Navbar = () => {
   const [active, setActive] = useState('');
   const [toggle, setToggle] = useState(false);
+  const { scrollYProgress } = useScroll();
 
   return (
     <nav className={`${styles.paddingX} w-full flex items-center py-5 fixed top-0 z-20 bg-primary`}>
+      <motion.div
+        className='fixed top-0 left-0 right-0 h-[3px] bg-[#915eff] origin-left z-[100]'
+        style={{ scaleX: scrollYProgress }}
+      />
       <div className='w-full flex justify-between items-center max-w-7xl mx-auto'>
         <Link
           className='flex items-center gap-2'

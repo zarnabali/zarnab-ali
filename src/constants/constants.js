@@ -27,7 +27,31 @@ import {
   steth,
   aiClothingDetection,
   football,
-  farmHome
+  farmHome,
+  drsami,
+  wearism,
+  olli,
+  daad,
+  cryptify,
+  proto,
+  enthsys,
+  angular,
+  aws,
+  kubernetes,
+  make,
+  n8n,
+  pycharm,
+  pytorch,
+  yolo,
+  redux,
+  tailwind,
+  figma,
+  expressjs,
+  c_hash,
+  solidity,
+  git,
+  docker,
+  pair_programing_agent
 } from "../assets";
 // import football from "../assets/football.png";
 
@@ -37,8 +61,16 @@ export const navLinks = [
     title: "About"
   },
   {
+    id: "awards",
+    title: "Awards"
+  },
+  {
     id: "work",
     title: "Work"
+  },
+  {
+    id: "resume",
+    title: "Resume"
   },
   {
     id: "contact",
@@ -48,113 +80,118 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Web Developer",
-    icon: web
-  },
-  {
-    title: "Mobile App Developer",
-    icon: mobile
+    title: "AI Engineer",
+    icon: creator
   },
   {
     title: "Full Stack Developer",
     icon: backend
   },
   {
-    title: "UI/UX Designer",
-    icon: creator
+    title: "Mobile App Developer",
+    icon: mobile
+  },
+  {
+    title: "Web Developer",
+    icon: web
   }
 ];
 
-const technologies = [
-  {
-    name: "HTML 5",
-    icon: html
-  },
-  {
-    name: "CSS 3",
-    icon: css
-  },
-  {
-    name: "JavaScript",
-    icon: javascript
-  },
-  {
-    name: "React JS",
-    icon: reactjs
-  },
-  {
-    name: "Next JS",
-    icon: next
-  },
-  {
-    name: "Node JS",
-    icon: nodejs
-  },
-  {
-    name: "Three JS",
-    icon: threejs
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb
-  },
-  {
-    name: "SQL",
-    icon: sql
-  },
-  {
-    name: "Dart",
-    icon: dart
-  },
-  {
-    name: "Flutter",
-    icon: flutter
-  }
+const frontendTechnologies = [
+  { name: "HTML 5", icon: html },
+  { name: "CSS 3", icon: css },
+  { name: "JavaScript", icon: javascript },
+  { name: "TypeScript", icon: typescript },
+  { name: "React JS", icon: reactjs },
+  { name: "Next JS", icon: next },
+  { name: "Angular", icon: angular },
+  { name: "Redux", icon: redux },
+  { name: "Tailwind", icon: tailwind },
+  { name: "Three JS", icon: threejs },
+  { name: "Figma", icon: figma },
 ];
 
-const technologies2 = [
-  {
-    name: "C++ & C#",
-    icon: c_plusplus
-  },
-  {
-    name: "Java",
-    icon: java
-  }
+const backendTechnologies = [
+  { name: "Node JS", icon: nodejs },
+  { name: "Express", icon: expressjs },
+  { name: "MongoDB", icon: mongodb },
+  { name: "SQL", icon: sql },
+  { name: "Solidity", icon: solidity },
+  { name: "AWS", icon: aws },
+];
+
+const aiTechnologies = [
+  { name: "PyTorch", icon: pytorch },
+  { name: "YOLO", icon: yolo },
+  { name: "n8n", icon: n8n },
+  { name: "Make", icon: make },
+  { name: "Pycharm", icon: pycharm },
+];
+
+const devopsTechnologies = [
+  { name: "Git", icon: git },
+  { name: "Docker", icon: docker },
+  { name: "Kubernetes", icon: kubernetes },
+];
+
+const languageTechnologies = [
+  { name: "C++", icon: c_plusplus },
+  { name: "C#", icon: c_hash },
+  { name: "Java", icon: java },
+  { name: "Dart", icon: dart },
+  { name: "Flutter", icon: flutter },
 ];
 
 const experiences = [
   {
-    title: "Web & Mobile Developer",
-    company_name: "Gynesys Lab",
-    icon: gynesysIcon, // Replace with the actual icon import
-    iconBg: "#383E56", // Background color for the icon
-    date: "Sept 2024 - Dec 2024",
+    title: "AI Automation & Integration Specialist",
+    company_name: "Proto IT Consultants",
+    icon: proto,
+    iconBg: "#E6DEDD",
+    date: "Mar 2026 – Present",
+    company_link: "https://www.linkedin.com/company/proto-it-consultants/posts/?feedView=all",
     points: [
-      "Developed and maintained responsive web applications using React.js and mobile applications using Flutter.",
-      "Collaborated with cross-functional teams, including designers, product managers, and backend developers, to deliver high-quality products.",
-      "Integrated RESTful APIs and third-party services to enhance application functionality.",
-      "Implemented state management solutions like Provider and Riverpod in Flutter for efficient app development.",
-      "Optimized applications for performance, scalability, and cross-browser compatibility.",
-      "Conducted code reviews and provided constructive feedback to ensure code quality and best practices."
+      "Developed end-to-end automation workflows using n8n, Make.io, and Zapier, streamlining business operations.",
+      "Engineered integrated solutions using Softr and Airtable to build dynamic, data-driven client portals.",
+      "Managed project requirements to compose automated pipelines, significantly cutting operational costs."
     ]
   },
   {
-    title: "Full Stack Developer",
+    title: "AI Full Stack Developer",
     company_name: "Rubrix Code",
-    icon: rubrixCode, // Replace with the actual icon import
-    iconBg: "#091720", // Background color for the icon
-    date: "Aug 2024 - Present",
+    icon: rubrixCode,
+    iconBg: "#091720",
+    date: "June 2024 – Feb 2026",
+    company_link: "https://www.linkedin.com/company/proto-it-consultants/posts/",
     points: [
-      
-        "Worked as a Full Stack Developer at Rubrix, collaborating with multiple clients to successfully deliver 7+ full-cycle projects.",
-        "Designed and implemented scalable and maintainable software architectures aligned with industry standards and best practices.",
-        "Ensured adherence to clean code principles, design patterns, and modern development techniques across frontend and backend systems.",
-        "Led and contributed to both client-side and server-side development, ensuring seamless integration and high performance.",
-        "Communicated effectively with stakeholders to translate requirements into technical solutions and maintain project alignment.",
-        "Performed rigorous testing and code reviews to maintain high-quality deliverables and ensure long-term maintainability."
-      
-        ]
+      "Delivered 9+ end-to-end projects, boosting development efficiency and cutting turnaround time by 30%.",
+      "Developed full-stack features (MERN & MEAN), significantly improving product performance and user experience.",
+      "Collaborated with cross-functional teams and led architecture planning, increasing project delivery speed by 25%."
+    ]
+  },
+  {
+    title: "Software Engineer Intern",
+    company_name: "Enthsys",
+    icon: enthsys,
+    iconBg: "#383E56",
+    date: "June 2025 – Aug 2025",
+    company_link: "https://www.linkedin.com/company/enthsys/posts/?feedView=all",
+    points: [
+      "Designed and implemented workflow automation using n8n, reducing manual effort across multiple operations.",
+      "Integrated APIs and third-party services within automated pipelines, improving system efficiency and data flow reliability."
+    ]
+  },
+  {
+    title: "Web & Mobile Developer",
+    company_name: "Gynesys Lab",
+    icon: gynesysIcon,
+    iconBg: "#383E56",
+    date: "Sept 2024 - Dec 2024",
+    company_link: "https://www.linkedin.com/company/genesysai/posts/?feedView=all",
+    points: [
+      "Developed responsive web and mobile applications using React.js and Flutter.",
+      "Integrated RESTful APIs and optimized performance for cross-browser compatibility."
+    ]
   }
 ];
 
@@ -162,135 +199,331 @@ const projects = [
   {
     name: "AI Clothing Detection" ,
     description:
-      "Built an AI-powered clothing detection model capable of identifying various clothing types and distinguishing colors with high accuracy. The model supports both live video and static image input, enabling real-time fashion recognition. It enhances retail and fashion tech solutions by automating clothing classification and color analysis for diverse use cases.",
+      "Advanced AI model leveraging YOLO for real-time detection and color classification of garments in live video feeds.",
     tags: [
       {
-        name: "python",
+        name: "ComputerVision",
         color: "blue-text-gradient"
       },
       {
-        name: "YOLO",
+        name: "DeepLearning",
         color: "green-text-gradient"
       },
       {
-        name: "computerVision",
+        name: "YOLOv8",
         color: "pink-text-gradient"
       }
     ],
     image: aiClothingDetection,
-    source_code_link: "https://github.com/zarnabali/AI-Clothing-Detection-"
+    source_code_link: "https://github.com/zarnabali/AI-Clothing-Detection-",
+    category: ["ai"]
   },
   {
     name: "Football Analysis AI Model" ,
     description:
-      "Developed an AI-based football analysis model that detects players, goalkeepers, referees, and teams in real time. It tracks ball possession, identifies offside situations, and delivers in-game insights from both live video and recorded footage, enhancing analysis for coaches, analysts, and broadcasters.",
+      "Real-time sports analytics system tracking players, ball possession, and tactical insights using computer vision.",
     tags: [
       {
-        name: "python",
+        name: "OpenCV",
         color: "blue-text-gradient"
       },
       {
-        name: "YOLO",
+        name: "ObjectTracking",
         color: "green-text-gradient"
       },
       {
-        name: "computerVision",
+        name: "SportsAnalytics",
         color: "pink-text-gradient"
       }
     ],
     image: football, // Temporarily using aiClothingDetection instead of football
-    source_code_link: "https://github.com/zarnabali/Football-Analysis-AI-Model"
+    source_code_link: "https://github.com/zarnabali/Football-Analysis-AI-Model",
+    category: ["ai"]
   },
   {
     name: "STETH",
     description:
-      "Got it! Here's the updated version of your medical wear eCommerce store in the same reference length:Built a medical wear eCommerce platform with modules for Admin, Students, and General Users. Features include dynamic pages, discount management, student verification, order tracking and analytics, inventory control, and role-based functionality for smooth and secure operations."
-        ,  tags: [
+      "Scalable medical eCommerce ecosystem with integrated admin dashboards, order tracking, and secure payment processing.",
+    tags: [
       {
-        name: "react",
+        name: "MERNStack",
         color: "blue-text-gradient"
       },
       {
-        name: "restapi",
+        name: "ReduxToolkit",
         color: "green-text-gradient"
       },
       {
-        name: "cloudinary and mongodb",
+        name: "Cloudinary",
         color: "pink-text-gradient"
       }
     ],
     image: steth,
-    source_code_link: "https://github.com/zarnabali/STETH_FULL_STACK"
+    github_links: [
+      { name: "Full Stack", link: "https://github.com/zarnabali/STETH_FULL_STACK" }
+    ],
+    deploy_link: "http://stethset.com/",
+    category: ["fullstack"]
   },
   {
     name: "Astronumerology",
     description:
-      "Built a 3D website for Astronumerology, featuring interactive 3D models, animations, and a fully responsive frontend for an engaging and immersive user experience.",
+      "Engaging 3D web experience combining celestial aesthetics with interactive models and responsive design.",
     tags: [
       {
-        name: "react",
+        name: "Three.js",
         color: "blue-text-gradient"
       },
       {
-        name: "3 JS",
+        name: "WebGL",
         color: "green-text-gradient"
       },
       {
-        name: "nodejs",
+        name: "3DDesign",
         color: "pink-text-gradient"
       }
     ],
     image: astronumerology,
-    source_code_link: "https://github.com/zarnabali/Astronumerology"
+    deploy_link: "https://astro-numberology.vercel.app/",
+    category: ["fullstack"]
   },
   {
     name: "Infinite E-Commerce",
     description:
-      "Developed Infinite, a stylish eCommerce platform with modules for Admin, Men, and Women. Integrated video animations, elegant UI design, dynamic product pages, role-based management, and smooth user experience for seamless browsing and shopping.",
+      "Modern fashion storefront featuring dynamic product management and a premium user interface with smooth animations.",
           tags: [
       {
-        name: "react",
+        name: "JWTAuth",
         color: "blue-text-gradient"
       },
       {
-        name: "mongodb",
+        name: "StripeAPI",
         color: "green-text-gradient"
       },
       {
-        name: "nodejs",
+        name: "ECommerce",
         color: "pink-text-gradient"
       }
     ],
     image: infiniteEcommerce,
-    source_code_link: "https://github.com/zarnabali/Infinite"
+    source_code_link: "https://github.com/zarnabali/Infinite",
+    category: ["fullstack"]
   },
   {
     name: "Farm Home",
     description:
-      "Built FarmHome, a farm management platform with Super Admin, Admin, Manager, and Assistant modules. Features include animal and breeding management, a marketplace with Stripe payments, role-based access, real-time updates via WebSockets, incident tracking, order management, AI breeding suggestions, AI chatbot, and multilingual support with translation in 5 languages.",
+      "Comprehensive agricultural management suite with AI-driven breeding insights and real-time incident monitoring.",
     tags: [
       {
-        name: "nextjs",
+        name: "Next.js14",
         color: "blue-text-gradient"
       },
       {
-        name: "mongodb",
+        name: "Socket.io",
         color: "green-text-gradient"
       },
       {
-        name: "nodejs",
+        name: "AgTech",
         color: "pink-text-gradient"
-      },
-      {
-        name: "webSockets",
-        color: "blue-text-gradient"
-      },
-      
+      }
     ],
     image: farmHome,
-    source_code_link: "https://github.com/zarnabali/FarmHouse"
+    source_code_link: "https://github.com/zarnabali/FarmHouse",
+    category: ["fullstack"]
+  },
+  {
+    name: "Daad E-commerce",
+    description:
+      "Multi-module enterprise solution for e-commerce, streamlining operations across vendors, delivery, and administration.",
+    tags: [
+      {
+        name: "MEANStack",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "RxJS",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Enterprise",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: daad,
+    github_links: [
+      { name: "E-comm", link: "https://github.com/zarnabali/daad-e-commerce" }
+    ],
+    deploy_link: "https://daadfashion.com/",
+    category: ["fullstack"]
+  },
+  {
+    name: "Wearism App",
+    description:
+      "AI-powered mobile lifestyle platform integrating social commerce and wardrobe management.",
+    tags: [
+      {
+        name: "VectorDB",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Embeddings",
+        color: "green-text-gradient",
+      },
+      {
+        name: "AIPipelines",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "ReactNative",
+        color: "orange-text-gradient",
+      },
+    ],
+    image: wearism,
+    deploy_link: "https://wearism.vercel.app/",
+    category: ["ai", "fullstack"]
+  },
+  {
+    name: "Dental Sami",
+    description:
+      "Patient-centric web platform for dental clinics, optimizing appointment workflows and digital presence.",
+    tags: [
+      {
+        name: "React.js",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "TailwindCSS",
+        color: "green-text-gradient",
+      },
+      {
+        name: "HealthcareUI",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: drsami,
+    github_links: [
+      { name: "Backend", link: "https://github.com/zarnabali/Dental_Website_Backend" },
+      { name: "Admin", link: "https://github.com/zarnabali/Dental_Website_Dashboard" },
+      { name: "Repos", link: "https://github.com/zarnabali?tab=repositories" }
+    ],
+    deploy_link: "https://dentistsami.com/",
+    category: ["fullstack"]
+  },
+  {
+    name: "Toolvio",
+    description:
+      "Schema-driven mobile platform for dynamic entity management and offline-first data synchronization.",
+    tags: [
+      {
+        name: "OfflineFirst",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "JSONSchema",
+        color: "green-text-gradient",
+      },
+      {
+        name: "DynamicUI",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: jobit,
+    github_links: [
+      { name: "Frontend", link: "https://github.com/zarnabali/Toolvio-Frontend" },
+      { name: "Backend", link: "https://github.com/zarnabali/Toolvio-Backend" }
+    ],
+    category: ["fullstack"]
+  },
+  {
+    name: "Olli Insure",
+    description:
+      "Robust insurance compliance engine architected for high-performance data handling and regulatory tracking.",
+    tags: [
+      {
+        name: "T3Stack",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "DrizzleORM",
+        color: "green-text-gradient",
+      },
+      {
+        name: "TypeScript",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: olli,
+    deploy_link: "https://website.olli.insure/",
+    category: ["ai", "fullstack"]
+  },
+  {
+    name: "Cryptify",
+    description:
+      "Next-generation 3D crypto token landing page featuring immersive GSAP animations and multi-language support.",
+    tags: [
+      {
+        name: "Web3UI",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "GSAPAnimation",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Next.js",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: cryptify,
+    source_code_link: "https://github.com/zarnabali?tab=repositories",
+    deploy_link: "https://criptify-main.vercel.app/",
+    category: ["fullstack"]
+  },
+  {
+    name: "Pair Programming Agent",
+    description:
+      "Advanced Agentic AI assistant providing real-time code analysis, intelligent debugging, and interactive learning for modern developers.",
+    tags: [
+      {
+        name: "AgenticAI",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "LangChain",
+        color: "green-text-gradient",
+      },
+      {
+        name: "LLMOps",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: pair_programing_agent,
+    source_code_link: "https://github.com/zarnabali/Pair-Progming-Agent",
+    category: ["ai"]
   }
-
 ];
 
-export { services, technologies, technologies2, experiences, projects };
+const awards = [
+  {
+    title: "2× UI/UX Champion",
+    icon: "🏆",
+    date: "2024 - 2025",
+    points: [
+      "1st Place at Deen Fest ’24 (FAST Islamabad) - Won the UI/UX Competition with Tamim Rizvi in Nov 2024.",
+      "1st Place at SOVENTURE ’25 - Successfully defended the title in Nov 2025 with Tamim Rizvi & Usairam Saeed.",
+      "Recognized for excellence in user-centric design, prototyping, and visual storytelling across two consecutive years."
+    ]
+  },
+  {
+    title: "ICPC Asia Topi Finalist",
+    icon: "💻",
+    date: "2024",
+    points: [
+      "Ranked 45th nationally in the first round of ICPC Asia Topi 2024, securing a spot among the top 60 teams in Pakistan.",
+      "Represented the team in the ICPC Asia Topi Finals at GIKI, competing against the country's most talented competitive programmers.",
+      "Walked away with a clear vision and intense motivation to return stronger, targeting a top 10 spot in the next competition."
+    ]
+  }
+];
+
+export { services, frontendTechnologies, backendTechnologies, aiTechnologies, devopsTechnologies, languageTechnologies, experiences, projects, awards };
